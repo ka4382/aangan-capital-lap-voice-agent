@@ -1,40 +1,45 @@
-# Aangan Capital Hindi voice agent
+# Aangan Capital LAP voice agent
 
-This SalesAgents AI assignment asks a Hindi-speaking voice agent to run a preliminary Loan Against Property (LAP) eligibility check for an existing customer. The demonstration should show how the agent handles a complete call, remembers volunteered details, and ends a call when another outcome applies.
+Priya conducts a preliminary Loan Against Property (LAP) eligibility check for existing Aangan Capital customers. The offer is for up to ₹75 lakh. The assignment tests what Priya says, which answers she remembers, and when she ends the call or refers the customer to a specialist. The [four-page assignment brief](prompt-engineer-voice-agent-design-aangan-capital-lap.pdf) defines the requirements.
 
-## Prompt audit before editing
+**Platform used:** Bolna Auto Build. The project owner reports creating Priya with a female voice and Hindi selected. The recruiter’s Google Form is the submission route. The workspace contains preparation materials. The exact prompt used for the final calls and the recording/transcript pairs are pending.
 
-The project folder was empty at the initial inspection. It contained no assignment PDF, notes, existing prompt, recordings, transcripts, or Git history. The requirements supplied in the assignment request are the working brief. If the original assignment is supplied, compare its wording and submission instructions before finalizing.
+## Project files
 
-| Audit question | Finding |
+| File | Use |
 | --- | --- |
-| Does the existing prompt contradict or omit a rule? | No baseline text was available to inspect. Identity gating, question order, eligibility limits, and exit handling all await comparison against the original prompt. |
-| Does the existing prompt make unsupported claims? | Cannot assess without the text. Check especially for a minimum property value, exclusions for joint owners or self-employed customers, quoted rates or fees, or a promise of final approval. The supplied brief supports none of these. |
-| What is actually deployed? | **Platform used — [awaiting platform name].** The active prompt and any separate opening greeting are unverified. |
-| What has been demonstrated? | No real call evidence was supplied. The test matrix contains planned cases. The test log is empty. |
+| [Prompt audit](docs/prompt-audit.md) | Compare the available configuration evidence with the PDF. Check the source and status of each finding before editing Bolna. |
+| [Proposed prompt](prompts/candidate_prompt.md) | Suggested instructions for review and testing. |
+| [Final tested prompt](prompts/system_prompt.md) | Placeholder to replace with the verbatim Bolna system instructions used for the selected calls. |
+| [Test matrix](docs/test-matrix.md) and [blank test log](docs/test-log.md) | Role-player cues, expected outcomes and a place to record actual observations. |
+| [Call evidence guide](call-evidence/README.md) | How to pair real audio with its transcript and check reviewer access. |
 
-## Set up and reproduce the demonstration
+## Reproduce a call
 
-1. Use a test agent in the chosen voice platform and a consenting role-player. The [candidate prompt](prompts/candidate_prompt.md) fixes the fictional customer name as **किरण वर्मा** so the demonstration does not depend on platform-specific variable syntax.
-2. Configure spoken Hindi and copy the candidate into the agent's system instructions. If the platform has a separate opening greeting, have exactly one opening question, asking only whether the named customer is speaking. Check what the caller actually hears from the start of the recording.
-3. Save the configuration used for the calls. Reopen or export the active version, then copy the **exact saved text** into [the deployed prompt file](prompts/system_prompt.md), replacing its entire placeholder. Record the platform name below. Capture any separate greeting and the language/voice settings so another tester can reproduce the call. If the saved text contains private information, replace it in the platform with fictional details before copying and testing that version.
-4. Pick a case from the [test matrix](docs/test-matrix.md). Run a real test call with the role-player giving the inputs in that row. Use a fresh conversation for each independent outcome. Some cases require two separate calls to exercise both sides of a boundary.
-5. Listen back, pair the recording with its transcript using the [evidence guide](call-evidence/README.md), and fill in the [test log](docs/test-log.md) with what happened. If you change the prompt, preserve the earlier run, identify its prompt version, and rerun the affected cases on the new version.
+1. Open the assignment agent in Bolna. Preserve the original system prompt export as `bolna-current-prompt.txt`. Keep the full, separately configured welcome message with the baseline for comparison. For a baseline call, use that configuration and label the run accordingly.
+2. For a proposed change, keep the baseline intact. Apply the selected wording in the test agent and check the welcome message separately. It must verify the named customer before disclosing the relationship or offer. Make sure that the system instructions and welcome message produce one opening question.
+3. For the Hindi demonstration, supply fictional test values for `customer_name` (Rahul / राहुल), `agent_name` (Priya / प्रिया), `agent_gender` (female), `company_name` (Aangan Capital) and `language_to_speak` (Hindi). Select a professional voice. For the English-language test, change the language input and use matching speech settings. Restore Hindi for the Hindi demonstration. Check the actual values available in Bolna before each run.
+4. Start a real test call with a consenting role-player. Use a fresh conversation and a case from the matrix. Let the role-player speak naturally, ask questions and give partial answers. Listen from the first audio turn, including the welcome message.
+5. Copy the exact saved instructions used for the selected calls into the final tested prompt file, replacing its entire placeholder. Record the welcome message, language, voice and version below. After a prompt change, keep the original run and reference its version in the log. Give every retest a new run ID.
+6. Follow the evidence guide, then fill in the test log from the actual calls. No application installation or API credentials are needed for these repository files.
 
-### Configuration to fill from the actual platform
-
-| Setting | Value |
+| Tested Bolna configuration | Fill after the selected calls |
 | --- | --- |
-| Platform name | [Pending] |
-| Tested agent version or local prompt commit | [Pending] |
-| Speech language and voice used | [Pending] |
-| Separate greeting, if configured (exact text) | [Pending] |
+| Agent version, export date or prompt commit | [Pending] |
+| Voice and language used per selected run | [Pending] |
+| Exact separate welcome message used | [Pending] |
 
 ## Submission checklist
 
-- [ ] Reconcile the supplied requirements with the original assignment file and confirm the requested submission format and call count, if specified.
-- [ ] Fill in the verified platform configuration and replace the deployed-prompt placeholder with the exact active text.
-- [ ] Run the scenario matrix. Log observed results, including deviations, and record any fixes and retests.
-- [ ] Select the real calls required by the assignment. Check that each recording plays, its transcript matches, and the test log identifies the pair and prompt version.
-- [ ] Review the submission for fictional identities and absence of phone numbers, credentials, private links, and customer data.
-- [ ] Assemble the final prompt, call evidence, and any other items expressly requested by the assignment. Submit through the requested channel when ready.
+- [ ] Run multiple real calls across different scenarios. Include at least one Hindi call (PDF p. 3). The PDF gives no exact total beyond “multiple”.
+- [ ] Supply the final system prompt text and verify that it matches the version used on the selected calls.
+- [ ] Pair each selected recording with its actual transcript/call log. Use fictional customer details. Check the audio, transcripts, filenames and platform export headers for real personal data.
+- [ ] At submission time, set every submitted evidence link to **Anyone with the link can view** and test playback and transcript access while signed out. The PDF requires viewable evidence links. The repository can stay local.
+- [ ] Complete the short note below using the actual call log. Describe scenarios planned and changes made after testing. Identify any retest by run ID.
+- [ ] Submit the prompt, evidence links and short note through the recruiter’s Google Form.
+
+### Short submission note to complete after testing
+
+**Situations planned.** Identity and privacy, Hindi qualification, eligibility limits, recalled and corrected answers, diversions, busy callbacks, disinterest and the loan-transfer switch. See the matrix for the caller cues.
+
+**Changes after testing.** [Pending real calls. For each change, give the run ID, the behavior heard, the wording changed and the retest outcome. If testing led to no edits, say so after reviewing the calls.]

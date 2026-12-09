@@ -1,0 +1,10 @@
+# Pair a real call with its transcript
+
+**Evidence pending.** Supply the recording and matching transcript for each demonstration call. Use a consenting role-player and fictional customer details. Keep real phone numbers, contact details, account information, credentials and private platform links out of the repository.
+
+1. Give each attempt its own run ID using the pattern `YYYY-MM-DD_Txx_rNN`. Use its actual date, its [test case ID](../docs/test-matrix.md) and an attempt number. Use a new attempt number for a retest.
+2. Keep the original recording in an approved private location. For local preparation, `call-evidence/local/` is ignored by Git. Name the audio file `<run-id>.<audio-extension>` and the matching transcript `<run-id>.transcript.md`. Use the actual audio format. Keep only fictional, shareable test material in any submission copy.
+3. Transcribe the actual recording or review a platform transcript against the audio. Label speakers **Agent** and **Customer**. Preserve the spoken Hindi, interruptions, corrections and mistakes. Mark unclear words as `[अस्पष्ट]` with an audio timestamp. Leave missing audio or a missing transcript marked pending in the log until it is available.
+4. Enter both filenames, the run ID and the tested prompt version in the [test log](../docs/test-log.md). Record any failure as heard. The expected behavior in the matrix is for comparison only.
+5. Before submission, open the pair, match the opening and closing turns, and review names, metadata and transcript headers for private data. If a call contains real personal details, make a fresh fictional test call for submission.
+6. At submission time, use the recruiter’s Google Form. For each selected call, provide one link that opens both audio and transcript, or a clearly labelled pair of links. Set every submitted link to **Anyone with the link can view**, as required by the assignment. Test each link in a signed-out browser and verify audio playback and transcript readability. Keep raw exports and private account or editing links out of the form.
