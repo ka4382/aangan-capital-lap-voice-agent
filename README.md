@@ -8,6 +8,7 @@ Priya conducts a preliminary Loan Against Property (LAP) eligibility check for e
 
 | File | Use |
 | --- | --- |
+| [Bolna baseline](bolna-current-prompt%20copy.txt) | Original nine-section text file supplied beside the PDF. Preserve this file for comparison with the final export. |
 | [Prompt audit](docs/prompt-audit.md) | Compare the available configuration evidence with the PDF. Check the source and status of each finding before editing Bolna. |
 | [Proposed prompt](prompts/candidate_prompt.md) | Suggested instructions for review and testing. |
 | [Final tested prompt](prompts/system_prompt.md) | Placeholder to replace with the verbatim Bolna system instructions used for the selected calls. |
@@ -16,7 +17,7 @@ Priya conducts a preliminary Loan Against Property (LAP) eligibility check for e
 
 ## Reproduce a call
 
-1. Open the assignment agent in Bolna. Preserve the original system prompt export as `bolna-current-prompt.txt`. Keep the full, separately configured welcome message with the baseline for comparison. For a baseline call, use that configuration and label the run accordingly.
+1. Open Priya in Bolna. Compare the active instructions with the preserved baseline. Copy the full, separately configured welcome message to the configuration record below. For a baseline call, use that configuration and label the run accordingly.
 2. For a proposed change, keep the baseline intact. Apply the selected wording in the test agent and check the welcome message separately. It must verify the named customer before disclosing the relationship or offer. Make sure that the system instructions and welcome message produce one opening question.
 3. For the Hindi demonstration, supply fictional test values for `customer_name` (Rahul / राहुल), `agent_name` (Priya / प्रिया), `agent_gender` (female), `company_name` (Aangan Capital) and `language_to_speak` (Hindi). Select a professional voice. For the English-language test, change the language input and use matching speech settings. Restore Hindi for the Hindi demonstration. Check the actual values available in Bolna before each run.
 4. Start a real test call with a consenting role-player. Use a fresh conversation and a case from the matrix. Let the role-player speak naturally, ask questions and give partial answers. Listen from the first audio turn, including the welcome message.
