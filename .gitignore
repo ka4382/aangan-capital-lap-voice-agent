@@ -1,43 +1,15 @@
-# Environment files and secrets
-.env
-.env.*
-*.env
-.envrc
-.secrets/
-secrets/
-.credentials/
-credentials/
-.aws/
-*.pem
-*.key
-*.p12
-*.pfx
-secrets.*
-credentials.*
-client_secret*.json
-service-account*.json
-api_key*
-api-key*
-*.token
-
-# Private exports and call artifacts (keep only the evidence guide in Git)
-/call-evidence/*
-!/call-evidence/README.md
-*.wav
-*.mp3
-*.m4a
-*.ogg
-*.webm
-*.mp4
-
-# Local working data and editor files
-/local/
-/tmp/
-/temp/
-/.cache/
-*.tmp
-*.bak
-*.log
-~$*
-.DS_Store
-Thumbs.db
+# Only the reviewed submission files below belong in Git. New files are private
+# by default, including Bolna exports (CSV/JSON), ZIPs, audio, transcripts,
+# phone-number lists, credentials, .env files, temporary files and local clones.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/prompt-engineer-voice-agent-design-aangan-capital-lap.pdf
+!/prompts/
+!/prompts/system_prompt.md
+!/docs/
+!/docs/test-results.md
+!/docs/test-matrix.md
+!/docs/changes-after-testing.md
+!/docs/drive-upload-checklist.md

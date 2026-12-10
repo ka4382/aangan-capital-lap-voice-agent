@@ -1,0 +1,2 @@
+# Preserve the supplied prompt's LF bytes on Windows checkouts.
+/prompts/system_prompt.md text eol=lf
