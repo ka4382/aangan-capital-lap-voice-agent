@@ -1,6 +1,6 @@
 # Aangan Capital · Loan Against Property voice agent
 
-Priya is a Hindi-speaking Bolna agent for existing Aangan Capital customers. She verifies who answered, introduces a pre-approved Loan Against Property (LAP) offer of up to ₹75 lakh, and checks whether a senior loan expert should call. The expert handles exact rates and the application. The [assignment PDF](prompt-engineer-voice-agent-design-aangan-capital-lap.pdf) defines the rules.
+Priya is a Hindi-speaking Bolna agent for existing Aangan Capital customers. She verifies who answered, introduces a pre-approved Loan Against Property (LAP) offer of up to ₹75 lakh, and checks whether a senior loan expert should call. The expert handles exact rates and the application. The [assignment brief](docs/assignment-brief.pdf) defines the rules.
 
 ## Review the submission
 

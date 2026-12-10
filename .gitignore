@@ -5,10 +5,10 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
-!/prompt-engineer-voice-agent-design-aangan-capital-lap.pdf
 !/prompts/
 !/prompts/system_prompt.md
 !/docs/
+!/docs/assignment-brief.pdf
 !/docs/test-results.md
 !/docs/test-matrix.md
 !/docs/changes-after-testing.md

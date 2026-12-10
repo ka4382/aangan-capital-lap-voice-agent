@@ -1,6 +1,6 @@
 # Test matrix
 
-The [assignment brief](../prompt-engineer-voice-agent-design-aangan-capital-lap.pdf) supplies the expectations. Each verdict covers the behavior named in its row. Call 01 tests the fresh-loan flow end to end. Calls 03 and 05 isolate the transfer switch and amount cap respectively. A correct final disposition can still fail an immediate-stop test.
+The [assignment brief](assignment-brief.pdf) supplies the expectations. Each verdict covers the behavior named in its row. Call 01 tests the fresh-loan flow end to end. Calls 03 and 05 isolate the transfer switch and amount cap respectively. A correct final disposition can still fail an immediate-stop test.
 
 | Call | Scenario | Expected behavior | Actual outcome | Verdict |
 | --- | --- | --- | --- | --- |
