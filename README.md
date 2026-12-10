@@ -2,7 +2,16 @@
 
 Priya is a Hindi-speaking Bolna agent for existing Aangan Capital customers. She verifies who answered, introduces a pre-approved Loan Against Property (LAP) offer of up to ₹75 lakh, and checks whether a senior loan expert should call. The expert handles exact rates and the application. The [assignment PDF](prompt-engineer-voice-agent-design-aangan-capital-lap.pdf) defines the rules.
 
-**Eight Hindi calls were reviewed.** The two-year tenure retest ended correctly. The cash-income retest reached the correct decision but still asked a redundant question. The fresh-loan call reached handoff with all seven answers, although the opening transcript has blank names and the handoff omits exact rates. [Results by call](docs/test-results.md) · [Pass/fail matrix](docs/test-matrix.md)
+## Review the submission
+
+| File | What to look for |
+| --- | --- |
+| [Exact Bolna system prompt](prompts/system_prompt.md) | Priya's instructions, including when to stop the eligibility check or hand off to a specialist. |
+| [Eight-call test matrix](docs/test-matrix.md) | The expected behavior, observed outcome and pass/fail verdict for each Hindi call. |
+| [Changes after testing](docs/changes-after-testing.md) | What failed in the cash-income and tenure tests, how the prompt changed, and what happened on each retest. |
+| [Detailed results](docs/test-results.md) | Transcript turn references for the decisions in the matrix. |
+
+**Four of eight calls passed their scenarios.** Call 06 correctly ended as ineligible, but Priya asked about cash a second time after a clear answer. That extra question failed the immediate-stop requirement. Call 08 passed the tenure retest by closing on the first two-year request.
 
 ## Voice and decision flow
 
@@ -23,20 +32,10 @@ The question order gives the call structure. A caller can answer several questio
 ## Bolna setup
 
 1. The project history identifies Bolna Auto Build, Hindi and a female voice. To reproduce the setup, create or open the Priya test agent and select a professional Hindi-speaking female voice. The source files do not identify the voice model or provider.
-2. Use the supplied [system prompt](prompts/system_prompt.md). The file preserves the attachment byte for byte, including its leading `system_prompt :` field label. The instruction text for Bolna starts at `# SECTION 1: IDENTITY AND DEMEANOUR`.
+2. The prompt file preserves the Bolna text byte for byte, including its leading `system_prompt :` field label. Paste the instructions beginning at `# SECTION 1: IDENTITY AND DEMEANOUR` into the agent.
 3. Supply a fictional `customer_name` for a test call. Section 9 also names `current_date`, `current_day`, `current_time`, `additional_context_from_rag`, `conversation_history` and `customer_utterance`. The PDF also requests `company_name`, `agent_name`, `agent_gender` and `language_to_speak`. The supplied prompt fixes Aangan Capital, Priya, her gender and Hindi in its wording. Those four variable bindings are absent.
-4. Check the welcome message separately in Bolna. Section 2 assumes the welcome has already played. Verify the test customer's name appears in the opening and that identity is clear before the pitch. The exact welcome configuration and deployed version for each call were not supplied.
+4. Check the welcome message separately in Bolna. Section 2 assumes the welcome has already played. In Call 01 the transcribed greeting left the names blank. Verify that the test customer's name appears and that identity is clear before the pitch.
 
 ## How the calls were reviewed
 
-Each numbered ZIP represents one attempt, including the two retests. The recording and transcript filenames were paired, each archive passed its integrity check, and each MP3 decoded through the end. The findings use the sequence of speaker turns in the supplied transcripts. Each matrix verdict applies to its stated scenario. The changes note compares the preserved Bolna baseline with the final prompt and identifies what the retests actually demonstrate.
-
-[Test results](docs/test-results.md) · [Test matrix](docs/test-matrix.md) · [Changes after testing](docs/changes-after-testing.md) · [Drive upload checklist](docs/drive-upload-checklist.md)
-
-## Before submitting
-
-- [ ] Review the exact prompt, test verdicts and changes note. The separate sanitized results summary was missing at review time. Reconcile it if available. Confirm per-call prompt versions in Bolna if making claims about when an edit went live.
-- [ ] Review the known gaps before signing off, particularly immediate cash disqualification, welcome-message names, variable bindings and explicit mention of exact rates at handoff. If you edit the deployed prompt, export the new text and identify any new test runs separately.
-- [ ] Review each recording and transcript for personal details and permission to share. Prepare shareable copies, then upload the eight pairs to Drive using the [pairing checklist](docs/drive-upload-checklist.md). Keep the raw Bolna CSV, recordings and transcripts outside GitHub.
-- [ ] Set the submitted Drive links to **Anyone with the link** with **Viewer** access. Open every link while signed out and check both playback and transcript readability.
-- [ ] After your explicit approval, publish the reviewed Git project if desired. Submit the system prompt text, the viewable recording/transcript links and the short note on planned scenarios and prompt changes through the recruiter's submission form.
+Each numbered call is one attempt. The matrix scores the first attempt and retest separately. Each recording was paired with its transcript and decoded through the end. The review used the order of the speaker turns to check when Priya had enough information to act. The sanitized Bolna summary records all eight calls as completed. The verdicts measure whether each call met the behavior specified in its matrix row.

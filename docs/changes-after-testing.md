@@ -18,4 +18,4 @@ The calls exercised fresh-loan qualification, a wrong-person answer, an existing
 
 **What the retest showed.** In 08, the caller again requested two years. Priya stated the range and ended the call as ineligible in the same turn. The retest passed.
 
-The prompt differences and the observed retest behavior are independently verifiable. The supplied files do not map Bolna revisions to individual calls or date the edits. The earlier candidate draft was a proposal. The transcripts establish what happened in each attempt, and the two saved prompt texts establish which instructions changed. [Call-by-call evidence](test-results.md)
+The dated edit notes place both retests on 10 December 2026 (India Standard Time). Call 06 ran on a different Bolna version from Call 04. Call 07 ran on the same version as 06, and Call 08 ran on a new version. The notes identify the version used for each call. The baseline and final prompt show the wording changes across the project, while the exact edit times and intermediate prompt texts remain unverified. [Call-by-call evidence](test-results.md)

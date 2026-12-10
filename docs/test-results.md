@@ -1,6 +1,6 @@
 # What happened in the eight Hindi calls
 
-Call numbers follow the filenames in the [Drive checklist](drive-upload-checklist.md). Turn numbers count nonempty speaker lines starting at 1 in each TXT file, including consecutive lines from the same speaker. These are paraphrases of the supplied transcripts. Archive and audio checks establish file integrity. A spoken promise of follow-up is the last observable event in these files.
+Call numbers match the recordings and transcripts in the separate evidence package. Turn numbers count nonempty speaker lines starting at 1 in each transcript, including consecutive lines from the same speaker. The table paraphrases those turns. Where Priya offered a callback, the transcript records the offer and the caller's response.
 
 | Call | What the caller supplied | What Priya did |
 | --- | --- | --- |
@@ -13,6 +13,6 @@ Call numbers follow the filenames in the [Drive checklist](drive-upload-checklis
 | **07 · Two-year tenure** | Requested two years after the other six topics. | Stated the 3–15 year range, then invited the caller to choose an eligible term (turns 17–19). Treated the reply mentioning three years as sufficient and proceeded to the senior-expert handoff (turns 20–23). The two-year answer should have ended the call. |
 | **08 · Two-year tenure retest** | Again requested two years, after supplying occupation and bank income across several speaker lines. | On the very next turn, stated the allowed range, explained ineligibility and closed (turns 19–21). No alternate term or expert handoff followed. |
 
-The opening blanks in 01 are visible in the transcript. Their cause and the exact welcome-message configuration are unverified. The results come directly from the eight ZIPs. No separate sanitized results summary, per-call configuration export or callback booking record was supplied.
+The opening blanks in 01 are visible in the transcript. Their cause and the exact welcome-message configuration are unverified. The sanitized results summary records all eight calls as completed. Under the matrix's binary criteria, 01 fails the end-to-end scenario and 06 fails the immediate-stop requirement.
 
 Use the [matrix](test-matrix.md) for the scenario verdicts and the [changes note](changes-after-testing.md) for the two failure/retest comparisons.
